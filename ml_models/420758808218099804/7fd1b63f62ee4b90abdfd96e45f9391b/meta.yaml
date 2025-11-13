@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/ChandhanaChowdaryPot/UpSkill/Retension_Model_Project/dash_dev_app/ml_models/420758808218099804/7fd1b63f62ee4b90abdfd96e45f9391b/artifacts
+end_time: 1760459999927
+entry_point_name: ''
+experiment_id: '420758808218099804'
+lifecycle_stage: active
+run_id: 7fd1b63f62ee4b90abdfd96e45f9391b
+run_name: RandomForest_with_Preprocessing
+run_uuid: 7fd1b63f62ee4b90abdfd96e45f9391b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760459984492
+status: 3
+tags: []
+user_id: ChandhanaChowdaryPot

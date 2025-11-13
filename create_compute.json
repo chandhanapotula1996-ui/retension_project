@@ -1,0 +1,14 @@
+{
+    "cluster_name": "Chandhana Potula",
+    "spark_version": "15.4.x-scala2.12",
+    "azure_attributes": {
+        "availability": "SPOT_WITH_FALLBACK_AZURE"
+    },
+    "node_type_id": "Standard_D4s_v3",
+    "autotermination_minutes": 60,
+    "data_security_mode": "DATA_SECURITY_MODE_AUTO",
+    "runtime_engine": "STANDARD",
+    "kind": "CLASSIC_PREVIEW",
+    "is_single_node": false,
+    "num_workers": 1
+}

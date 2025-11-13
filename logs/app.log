@@ -1,0 +1,48 @@
+[2025-10-24 14:21:14,507] [INFO] ui_utils.dash_utils: File test_customer_data.csv saved to output_data/ directory.
+[2025-10-24 14:21:14,507] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:21:18,149] [INFO] ml_utils.model_inference: Model inference completed.
+[2025-10-24 14:21:18,149] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-10-24 14:21:56,148] [INFO] ui_utils.dash_utils: File car data1.csv saved to output_data/ directory.
+[2025-10-24 14:21:56,150] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:21:56,173] [ERROR] ml_utils.model_inference: Error during model inference: columns are missing: {'income', 'age', 'gender'}
+[2025-10-24 14:21:56,188] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-10-24 14:24:04,291] [INFO] __main__: File upload component initialized.
+[2025-10-24 14:24:15,837] [INFO] __main__: File upload component initialized.
+[2025-10-24 14:24:40,822] [INFO] ui_utils.dash_utils: File test_customer_data.csv saved to output_data/ directory.
+[2025-10-24 14:24:40,822] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:24:44,660] [INFO] ml_utils.model_inference: Model inference completed.
+[2025-10-24 14:24:44,674] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-10-24 14:26:04,312] [INFO] __main__: File upload component initialized.
+[2025-10-24 14:26:17,127] [INFO] __main__: File upload component initialized.
+[2025-10-24 14:26:42,599] [INFO] ui_utils.dash_utils: File quikr car dataset.csv saved to output_data/ directory.
+[2025-10-24 14:26:42,599] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:26:46,556] [ERROR] ml_utils.model_inference: Error during model inference: columns are missing: {'income', 'gender', 'age'}
+[2025-10-24 14:26:46,578] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-10-24 14:28:04,268] [INFO] ui_utils.dash_utils: File quikr car dataset.csv saved to output_data/ directory.
+[2025-10-24 14:28:04,270] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:28:04,324] [ERROR] ml_utils.model_inference: Error during model inference: columns are missing: {'income', 'gender', 'age'}
+[2025-10-24 14:28:04,340] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-10-24 14:28:35,882] [INFO] ui_utils.dash_utils: File test_customer_data.csv saved to output_data/ directory.
+[2025-10-24 14:28:35,888] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:28:35,968] [INFO] ml_utils.model_inference: Model inference completed.
+[2025-10-24 14:28:35,993] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-10-24 14:29:49,582] [INFO] ui_utils.dash_utils: File car data2.csv saved to output_data/ directory.
+[2025-10-24 14:29:49,584] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-10-24 14:29:49,614] [ERROR] ml_utils.model_inference: Error during model inference: columns are missing: {'income', 'gender', 'age'}
+[2025-10-24 14:29:49,624] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-11-06 11:56:51,247] [INFO] __main__: File upload component initialized.
+[2025-11-06 11:56:59,323] [INFO] __main__: File upload component initialized.
+[2025-11-06 11:57:41,313] [INFO] ui_utils.dash_utils: File quikr car dataset.csv saved to output_data/ directory.
+[2025-11-06 11:57:41,314] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-11-06 11:57:51,548] [ERROR] ml_utils.model_inference: Error during model inference: columns are missing: {'gender', 'age', 'income'}
+[2025-11-06 11:57:51,565] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-11-06 11:58:36,249] [INFO] ui_utils.dash_utils: File test_customer_data.csv saved to output_data/ directory.
+[2025-11-06 11:58:36,250] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-11-06 11:58:36,277] [INFO] ml_utils.model_inference: Model inference completed.
+[2025-11-06 11:58:36,277] [INFO] ui_utils.dash_utils: Function to return a plot to the callback
+[2025-11-13 15:21:33,885] [INFO] __main__: File upload component initialized.
+[2025-11-13 15:22:17,583] [INFO] __main__: File upload component initialized.
+[2025-11-13 15:24:24,391] [INFO] ui_utils.dash_utils: File test_customer_data.csv saved to output_data/ directory.
+[2025-11-13 15:24:24,410] [INFO] ml_utils.model_inference: Starting model inference.
+[2025-11-13 15:25:05,452] [INFO] ml_utils.model_inference: Model inference completed.
+[2025-11-13 15:25:05,491] [INFO] ui_utils.dash_utils: Function to return a plot to the callback

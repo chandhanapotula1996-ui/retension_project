@@ -1,0 +1,64 @@
+# This is a Databricks asset bundle definition for dash_dev_app.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+bundle:
+  name: dash_dev_app
+  uuid: 8e2d6e39-c4fe-4079-ae81-a599a2365eb1
+
+# artifacts:
+#   python_artifact:
+#     type: whl
+#     build: uv build --wheel
+
+include:
+  - resources/*.yml
+
+# resources:
+#   jobs:
+#     demo_job:
+#       name: demo_job
+#       # job_id: 416002434562188
+#       tasks:
+#         - task_key: notebook
+#           notebook_task:
+#             notebook_path: app.ipynb
+#             source: WORKSPACE
+#           job_cluster_key: Job_cluster
+#       job_clusters:
+#         - job_cluster_key: Job_cluster
+#           new_cluster:
+#             spark_version: 15.4.x-scala2.12
+#             azure_attributes:
+#               first_on_demand: 1
+#               availability: SPOT_WITH_FALLBACK_AZURE
+#               spot_bid_max_price: -1
+#             node_type_id: Standard_D4ds_v4
+#             spark_env_vars:
+#               PYSPARK_PYTHON: /databricks/python3/bin/python3
+#             enable_elastic_disk: true
+#             data_security_mode: SINGLE_USER
+#             runtime_engine: PHOTON
+#             num_workers: 8
+#       queue:
+#         enabled: true
+
+
+targets:
+  dev:
+    # The default target uses 'mode: development' to create a development copy.
+    # - Deployed resources get prefixed with '[dev my_user_name]'
+    # - Any job schedules and triggers are paused by default.
+    # See also https://docs.databricks.com/dev-tools/bundles/deployment-modes.html.
+    mode: development
+    default: true
+    workspace:
+      host: https://adb-3641045682923922.2.azuredatabricks.net/
+      root_path: /Workspace/Users/potulasiri6@gmail.com/bundle_development/${bundle.name}/${bundle.target}
+
+    presets:
+      # Set dynamic_version: true on all artifacts of type "whl".
+      # This makes "bundle deploy" add a timestamp to wheel's version before uploading,
+      # new wheel takes over the previous installation even if actual wheel version is unchanged.
+      # See https://docs.databricks.com/aws/en/dev-tools/bundles/settings
+      artifacts_dynamic_version: true
+
+  
